@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Penjualan Gading</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Header -->
+      <header>
+         <div class="judul">BASRENG OY!</div>
+       
+         <!-- nav -->
+          <nav>
+                <ul>
+                    <li><a href="#Beranda">Beranda</a></li>
+                    <li><a href="#Menu Penjualan">Menu Penjualan</a></li>
+                    <li><a href="#Tentang Kami">Tentang Kami</a></li>
+                    <li><a href="#Kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="menu-icon">&#9776;</div>
+
+      </header>
+
+      <!-- Beranda -->
+      <section class="main-beranda" id="Beranda">
+          <h2>Kriuk Senyum: Siap Jadi Teman Nonton dan Ngobrol Asyik</h2>
+          <p>Jangan cuma dilihat, harus dicoba! Basreng kami bukan sekadar camilan biasa, tapi snack penyelamat mood saat lapar mendadak.</p>
+          <button class="submit"><a href="https://wa.me/6282249855037">Hubungi Saya</a>
+</button>
+      </section>
+
+      <!-- menu -->
+       <section class="menu-section">
+    <h2>Menu Makanan</h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="gambar/basreng.jpg" alt="Menu 1">
+            <h3>Basreng Pedas</h3>
+            <p class="harga">Rp 2.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="gambar/kerupuk seblak.jpg" alt="Menu 2">
+            <h3>kerupuk Seblak</h3>
+            <p class="harga">Rp 2.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="gambar/capung.jpg" alt="Menu 3">
+            <h3>Stick Capung</h3>
+            <p class="harga">Rp 2.000</p>
+            <button>Beli</button>
+        </div>
+
+        <!-- owner -->
+          <section class="owner-section">
+        <div class="owner-card">
+            <img src="gambar/own.jpg" alt="Foto Owner">
+            <h2>Audy Gading Pramudya</h2>
+            <p>Seorang pengembang website yang berpengalaman dalam membuat tampilan UI modern, interaktif, dan responsif untuk berbagai kebutuhan bisnis.</p>
+        </div>
+    </section>
+    </div>
+</section>
+
+<!--  Tentang -->
+  <section class="main-tentang" id="Tentang">
+     <div class="hero-tentang">
+         <h2>Tentang kami</h2>
+         <img src="gambar/kerupuk seblak.jpg" alt="gambar">
+         <p>Kerupuk seblak adalah istilah populer dalam kuliner pedas Indonesia, khususnya dari Bandung, Jawa Barat. Istilah ini merujuk pada dua jenis hidangan utama:</p>
+         <!-- list -->
+          <div class="list-tentang">
+             <ul>
+                <li>Seblak Basah (Seblak Kuah)</li>
+                <li>Seblak Basah (Seblak Kuah)</li>
+             </ul>
+          </div>
+     </div>
+  </section>
+
+
+  <!--  diskon -->
+    <section class="harga" id="Harga">
+  <h2>Harga Spesial Seblak!</h2>
+
+  <div class="card-container">
+    <!-- Card 1 -->
+    <div class="card-harga">
+      <img src="gambar/basreng.jpg" alt="Seblak Basah">
+      <h3>Seblak Basah</h3>
+      <p class="harga-normal">Rp 15.000</p>
+      <p class="harga-diskon">Rp 12.000</p>
+      <button>Beli Sekarang</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card-harga">
+      <img src="gambar/capung.jpg" alt="Seblak Kering">
+      <h3>Seblak Kering</h3>
+      <p class="harga-normal">Rp 18.000</p>
+      <p class="harga-diskon">Rp 14.000</p>
+      <button>Beli Sekarang</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="form-pesan" id="Pesan">
+  <h2>Form Pemesanan Seblak</h2>
+
+  <form action="#" method="post">
+    <div class="input-group">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+    </div>
+
+    <div class="input-group">
+      <label for="nohp">Nomor HP</label>
+      <input type="tel" id="nohp" name="nohp" placeholder="Contoh: 08123456789" required>
+    </div>
+
+    <div class="input-group">
+      <label for="menu">Pilih Menu Seblak</label>
+      <select id="menu" name="menu" required>
+        <option value="">-- Pilih Menu --</option>
+        <option value="basah">Seblak Basah (Kuah)</option>
+        <option value="kering">Seblak Kering</option>
+        <option value="ceker">Seblak Ceker Pedas</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="jumlah">Jumlah Pesanan</label>
+      <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Contoh: 2" required>
+    </div>
+
+    <div class="input-group">
+      <label for="alamat">Alamat Pengantaran</label>
+      <textarea id="alamat" name="alamat" rows="4" placeholder="Masukkan alamat lengkap" required></textarea>
+    </div>
+
+    <button type="submit">Kirim Pesanan</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Kolom 1 -->
+    <div class="footer-about">
+      <h3>Gading Store</h3>
+      <p>
+        Seblak pedas gurih, nikmat, dan bikin nagih!  
+        Dibuat dari bahan segar setiap hari untuk menjaga cita rasa terbaik.
+      </p>
+    </div>
+
+    <!-- Kolom 2 -->
+    <div class="footer-menu">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#Tentang">Tentang Kami</a></li>
+        <li><a href="#Harga">Harga</a></li>
+        <li><a href="#Pesan">Pesan</a></li>
+      </ul>
+    </div>
+
+    <!-- Kolom 3 -->
+    <div class="footer-contact">
+      <h4>Kontak</h4>
+      <p><i class="fa fa-phone"></i> 0822-4985-5037</p>
+      <p><i class="fa fa-envelope"></i> auydgadingp18@gmail.com</p>
+      <p><i class="fa fa-map-marker"></i> Tengerang Selatan</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Gading Store. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+<script>
+function toggleMenu() {
+    const menu = document.querySelector('nav ul');
+    menu.classList.toggle('show');
+}
+</script>
+
+</html>

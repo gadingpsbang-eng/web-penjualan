@@ -1,0 +1,735 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.judul {
+    color: rgb(235, 9, 9);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+nav ul li a:hover {
+    background-color: rgb(0, 183, 255);
+    color: white;
+}
+
+/* Default: menu-icon disembunyikan */
+.menu-icon {
+    display: none;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+    nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        width: 200px;
+        flex-direction: column;
+        gap: 0;
+        display: none;
+        padding: 10px 0;
+        box-shadow: 0 0 10px rgba(0,0,0,.2);
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    nav ul li a {
+        width: 100%;
+        padding: 15px;
+        border-radius: 0;
+        color: black;
+    }
+
+    nav ul li a:hover {
+        background-color: rgb(0, 183, 255);
+        color: white;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+}
+
+
+/* beranda */
+.main-beranda {
+    padding: 20px;
+    background-image: url('gambar/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 750px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.main-beranda {
+    flex-direction: column;
+    color: white;
+}
+
+.main-beranda h2 {
+     font-size: 70px;
+}
+
+.main-beranda p {
+     margin-top: 10px;
+     font-size: 16px;
+}
+
+.submit {
+    margin-top: 10px;
+    padding: 15px 25px;
+    border-radius: 20px;
+    background-color: red;
+    border: none;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+a {
+     text-decoration: none;
+     color: white;
+}
+
+.submit:hover {
+    background-color: rgb(41, 38, 38);
+    color: white;
+}
+
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    color: black;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f7f7f7;
+}
+
+.menu-section {
+    margin-top: 150px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.menu-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    transition: 0.3s ease-in-out;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    font-size: 20px;
+    margin: 12px 0 5px;
+}
+
+.harga {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e60000;
+}
+
+button  {
+     padding: 10px 20px;
+     margin-top: 20px;
+     background-color: #e60000;
+     color: #f7f7f7;
+     border-radius: 5px;
+}
+
+/* ✨ Animasi umum */
+.fade-up {
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ✨ Animasi Header */
+header {
+    animation: slideDown 0.8s ease forwards;
+    opacity: 0;
+}
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ✨ Animasi Tombol */
+.submit, button {
+    animation: popIn 1.1s ease forwards;
+    transform: scale(0.8);
+    opacity: 0;
+}
+@keyframes popIn {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ✨ Animasi Menu Card */
+.menu-card {
+    animation: fadeCard 1.2s ease forwards;
+    opacity: 0;
+}
+@keyframes fadeCard {
+    0% {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ✨ Animasi Gambar Card */
+.menu-card img {
+    transition: 0.4s;
+}
+.menu-card:hover img {
+    transform: rotate(2deg) scale(1.07);
+}
+
+.main-beranda {
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+}
+
+
+/* Animasi muncul kartu */
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.owner-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.owner-card {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: fadeUp 1s ease-in-out;
+}
+
+/* Hover animasi foto */
+.owner-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ff4343;
+    margin-bottom: 15px;
+    transition: 0.5s;
+}
+
+.owner-card img:hover {
+    transform: scale(1.08);
+    border-color: #000;
+}
+
+.owner-card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.owner-card p {
+    font-size: 14px;
+    color: #4a4a4a;
+}
+
+
+/* Bagian utama */
+.main-tentang {
+    margin-top: 150px;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #fff;
+    overflow: hidden; /* biar animasi gak keluar area */
+}
+
+/* Kontainer isi */
+.hero-tentang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    animation: fadeInUp 1.2s ease-in-out both;
+}
+
+/* Judul */
+.hero-tentang h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    animation: slideDown 1s ease-in-out both;
+}
+
+/* Gambar */
+.hero-tentang img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: zoomIn 1.3s ease-in-out both;
+}
+
+/* Paragraf */
+.hero-tentang p {
+    max-width: 600px;
+    text-align: justify;
+    color: #555;
+    line-height: 1.6;
+    animation: fadeIn 2s ease-in-out both;
+}
+
+/* Daftar */
+.list-tentang ul {
+    list-style-type: disc;
+    text-align: left;
+    margin: 10px auto;
+    padding-left: 20px;
+    max-width: 400px;
+    animation: fadeInUp 1.8s ease-in-out both;
+}
+
+.list-tentang li {
+    margin-bottom: 5px;
+    color: #444;
+}
+
+/* Efek animasi (keyframes) */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    .hero-tentang img {
+        width: 90%;
+    }
+
+    .hero-tentang p, .list-tentang ul {
+        text-align: center;
+    }
+}
+
+/* BAGIAN HARGA */
+.harga {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff7f0;
+}
+
+.harga h2 {
+    font-size: 32px;
+    color: #ff5722;
+    margin-bottom: 40px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* CARD */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card-harga {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 230px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.card-harga:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+.card-harga img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* HARGA */
+.harga-normal {
+    text-decoration: line-through;
+    color: #999;
+    margin: 5px 0;
+}
+
+.harga-diskon {
+    font-size: 22px;
+    color: #e53935;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* TOMBOL */
+.card-harga button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.card-harga button:hover {
+    background-color: #e64a19;
+}
+
+/* Animasi */
+@keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* Bagian Form */
+.form-pesan {
+    background-color: #fff7f0;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.form-pesan h2 {
+    font-size: 30px;
+    color: #ff5722;
+    margin-bottom: 30px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Form */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+/* Input group */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 600;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 8px rgba(255,87,34,0.3);
+    outline: none;
+}
+
+/* Tombol */
+button[type="submit"] {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #e64a19;
+}
+
+/* Animasi */
+@keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+}
+/* Footer Utama */
+.footer {
+    background-color: #ff5722;
+    color: white;
+    padding: 50px 20px 20px;
+    font-family: 'Poppins', sans-serif;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Kontainer kolom */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+/* Kolom footer */
+.footer-about,
+.footer-menu,
+.footer-contact {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Judul kolom */
+.footer h3, .footer h4 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Teks deskripsi */
+.footer-about p {
+    line-height: 1.6;
+    color: #fffbe9;
+}
+
+/* Menu */
+.footer-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-menu li {
+    margin-bottom: 8px;
+}
+
+.footer-menu a {
+    color: #fffbe9;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-menu a:hover {
+    color: #ffe0b2;
+}
+
+/* Kontak */
+.footer-contact p {
+    margin-bottom: 8px;
+    color: #fffbe9;
+}
+
+/* Bawah footer */
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    font-size: 14px;
+    color: #fffde7;
+}
+
+/* Animasi lembut */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
